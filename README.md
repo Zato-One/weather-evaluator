@@ -4,6 +4,19 @@
 
 **⚠️ This project is currently in active development. Some services may be incomplete or not yet implemented.**
 
+### 📊 Implementation Status
+
+**Core Services: 5/6 Complete (83%)**
+
+| Service | Status |
+|---------|--------|
+| ✅ forecast-fetcher | Implemented |
+| ✅ forecast-writer | Implemented |
+| ✅ actual-weather-fetcher | Implemented |
+| ✅ actual-weather-writer | Implemented |
+| ✅ forecast-evaluator | Implemented |
+| ❌ accuracy-api | Not implemented |
+
 ---
 
 Distributed microservices system for evaluating the accuracy of weather forecasts from multiple public APIs.  
